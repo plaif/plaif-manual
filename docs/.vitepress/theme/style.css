@@ -1,0 +1,121 @@
+:root {
+  --vp-font-family-base: 'Pretendard Variable', sans-serif;
+  --vp-c-brand-1:#0079ab;
+  --vp-c-brand-2:#006995;
+  --vp-c-brand-3:#0079ab;
+  --vp-c-brand-soft:#00b7ec17;
+  --vp-c-text-1:#17263a;
+  --vp-c-text-2:#536376;
+  --vp-c-bg-soft:#f5f8fb;
+}
+.dark {
+  --vp-c-brand-1:#48cef5;
+  --vp-c-brand-2:#8cdeff;
+  --vp-c-text-1:#eef5ff;
+  --vp-c-text-2:#b0bdce;
+  --vp-c-bg-soft:#222732;
+}
+html { scrollbar-gutter: stable; }
+
+/* Bound the desktop scroll area to the space below the fixed header. */
+@media (min-width: 960px) {
+  .Layout .VPSidebar {
+    top: calc(var(--vp-layout-top-height, 0px) + var(--vp-nav-height));
+    bottom: 0;
+    padding-top: 0;
+  }
+  .VPSidebar > .curtain { display: none; }
+}
+
+/* Keep the same sticky row for the outline and its "back to top" fallback. */
+@media (min-width: 960px) and (max-width: 1279px) {
+  .VPLocalNav.has-sidebar.empty { display: block; }
+  .VPLocalNav.has-sidebar .container { justify-content: flex-end; }
+}
+
+body {word-break:keep-all;overflow-wrap:anywhere}
+.VPNavBarTitle .title {font-weight:750;font-size:18px;letter-spacing:-.5px}
+.VPNavBarTitle img.logo {height:30px}
+.vp-doc table {font-size:15px}
+.vp-doc th {white-space:nowrap}
+.vp-doc tr td:first-child {min-width:95px}
+.vp-doc .custom-block.info {background:var(--vp-c-brand-soft);border-left:3px solid #00b7ec}
+.vp-doc .custom-block.warning {border-left:3px solid #e7a11b}
+.vp-doc .custom-block p {font-size:15px;line-height:1.75}
+.VPSidebar .studio-version {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 25px 0 23px;
+  margin-bottom: 4px;
+  border-bottom: 1px solid var(--vp-c-divider);
+  color: var(--vp-c-text-1);
+}
+.studio-version svg { width: 45px; height: 45px; flex: none; }
+.studio-version strong {
+  display: block;
+  font-size: 19px;
+  font-weight: 720;
+  letter-spacing: -.5px;
+  line-height: 25px;
+}
+.studio-version span {
+  display: block;
+  margin-top: 2px;
+  font-size: 14px;
+  font-weight: 550;
+  letter-spacing: .1px;
+  line-height: 20px;
+  color: var(--vp-c-text-2);
+}
+.manual-index .vp-doc h1 {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 4px 16px;
+}
+.manual-index .vp-doc h1 span {
+  font-size: 18px;
+  line-height: 1.5;
+  letter-spacing: -.02em;
+  color: var(--vp-c-text-2);
+}
+.manual-index .vp-doc table:first-of-type :is(th, td):first-child {
+  min-width: 3.5rem;
+  white-space: nowrap;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+.manual-index .vp-doc table:first-of-type td:nth-child(2) {min-width:110px}
+
+/* Keep the version button next to the logo link, outside its clickable area. */
+@media (min-width: 960px) {
+  .VPNavBar.has-sidebar .container > .title {
+    position: relative;
+    width: auto;
+    padding-right: 0;
+  }
+  .VPNavBar.has-sidebar .container > .content { padding-left: 0; z-index: 3; }
+  .VPNavBar.has-sidebar .content .content-body { background: transparent; }
+  .VPNavBar.has-sidebar:not(.home) { background: var(--vp-nav-bg-color); }
+  .VPNavBar.has-sidebar .VPNavBarTitle .title { border-color: transparent; }
+  .VPNavBar.has-sidebar .divider { padding-left: 0; }
+}
+@media (max-width: 460px) {
+  .VPNavBarTitle .title { font-size: 16px; }
+  .VPNavBarTitle img.logo { height: 25px; }
+  .VPNavBar .wrapper { padding-left: 12px; }
+}
+@media (max-width: 400px) {
+  .VPNavBar .container .content-body { column-gap: 0; }
+  .VPNavBarTitle .title { font-size: 14px; }
+  .VPNavBarTitle img.logo { margin-right: 5px; width: 22px; height: 22px; }
+  .VPNavBar .version-picker .trigger { padding-inline: 7px 3px; font-size: 13px; }
+}
+@media (max-width: 359px) {
+  .VPNavBarTitle img.logo { display: none; }
+}
+@media (min-width: 768px) and (max-width: 840px) {
+  .VPNavBar .content-body .VPNavBarSearch { padding-left: 10px; }
+}

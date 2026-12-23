@@ -1,0 +1,456 @@
+[
+  {
+    "text": "목차와 읽는 방법",
+    "link": "/ko/manual/"
+  },
+  {
+    "text": "1장 시작하기",
+    "collapsed": true,
+    "items": [
+      {
+        "text": "1.1 이 프로그램으로 할 수 있는 일",
+        "link": "/ko/manual/getting-started"
+      },
+      {
+        "text": "1.2 로봇의 구성",
+        "link": "/ko/manual/getting-started/robot"
+      },
+      {
+        "text": "1.3 로봇의 위치를 나타내는 두 가지 방법",
+        "link": "/ko/manual/getting-started/coordinates"
+      },
+      {
+        "text": "1.4 작업을 가르치는 흐름",
+        "link": "/ko/manual/getting-started/workflow"
+      },
+      {
+        "text": "1.5 안전 수칙",
+        "link": "/ko/manual/getting-started/safety"
+      },
+      {
+        "text": "1.6 화면 크기와 조작",
+        "link": "/ko/manual/getting-started/display"
+      }
+    ]
+  },
+  {
+    "text": "2장 공통 화면",
+    "collapsed": true,
+    "items": [
+      {
+        "text": "2.1 상단 표시줄",
+        "link": "/ko/manual/interface"
+      },
+      {
+        "text": "2.2 메뉴",
+        "link": "/ko/manual/interface/menu"
+      },
+      {
+        "text": "2.3 새로고침",
+        "link": "/ko/manual/interface/refresh"
+      },
+      {
+        "text": "2.4 외부 제어",
+        "link": "/ko/manual/interface/external-control"
+      },
+      {
+        "text": "2.5 컨트롤 매니저",
+        "link": "/ko/manual/interface/control-manager"
+      },
+      {
+        "text": "2.6 핸드가이드",
+        "link": "/ko/manual/interface/hand-guide"
+      },
+      {
+        "text": "2.7 동작 모드 (REAL / SIM)",
+        "link": "/ko/manual/interface/mode"
+      },
+      {
+        "text": "2.8 상태창",
+        "link": "/ko/manual/interface/status"
+      },
+      {
+        "text": "2.9 로봇 콘솔 열기",
+        "link": "/ko/manual/interface/console"
+      },
+      {
+        "text": "2.10 실행 조건 안내",
+        "link": "/ko/manual/interface/requirements"
+      },
+      {
+        "text": "2.11 레시피 실행 중 화면 잠금",
+        "link": "/ko/manual/interface/lock"
+      },
+      {
+        "text": "2.12 화면을 덮는 안내 창",
+        "link": "/ko/manual/interface/overlays"
+      },
+      {
+        "text": "2.13 저장하지 않고 나갈 때",
+        "link": "/ko/manual/interface/unsaved"
+      },
+      {
+        "text": "2.14 숫자 입력판",
+        "link": "/ko/manual/interface/keypad"
+      },
+      {
+        "text": "2.15 알림과 확인 창",
+        "link": "/ko/manual/interface/notifications"
+      }
+    ]
+  },
+  {
+    "text": "3장 홈",
+    "collapsed": true,
+    "items": [
+      {
+        "text": "3.1 홈 화면 구성",
+        "link": "/ko/manual/home"
+      },
+      {
+        "text": "3.2 기능별 카드 안내",
+        "link": "/ko/manual/home#cards"
+      }
+    ]
+  },
+  {
+    "text": "4장 레시피",
+    "collapsed": true,
+    "items": [
+      {
+        "text": "4.1 레시피 목록 화면",
+        "link": "/ko/manual/recipes"
+      },
+      {
+        "text": "4.2 레시피 찾기",
+        "link": "/ko/manual/recipes/find"
+      },
+      {
+        "text": "4.3 새 레시피 만들기",
+        "link": "/ko/manual/recipes/create"
+      },
+      {
+        "text": "4.4 레시피 열기",
+        "link": "/ko/manual/recipes/open"
+      },
+      {
+        "text": "4.5 레시피 복사하기",
+        "link": "/ko/manual/recipes/copy"
+      },
+      {
+        "text": "4.6 레시피 삭제하기",
+        "link": "/ko/manual/recipes/delete"
+      },
+      {
+        "text": "4.7 레시피 내보내기와 가져오기",
+        "link": "/ko/manual/recipes/import-export"
+      }
+    ]
+  },
+  {
+    "text": "5장 레시피 편집",
+    "collapsed": true,
+    "items": [
+      {
+        "text": "5.1 레시피의 구조: 페이즈, 컬럼, 블록",
+        "link": "/ko/recipe/structure"
+      },
+      {
+        "text": "5.2 화면 구성",
+        "link": "/ko/recipe/screen"
+      },
+      {
+        "text": "5.3 블록 놓기",
+        "link": "/ko/recipe/blocks"
+      },
+      {
+        "text": "5.4 컬럼 다루기",
+        "link": "/ko/recipe/columns"
+      },
+      {
+        "text": "5.5 페이즈 다루기",
+        "link": "/ko/recipe/phases"
+      },
+      {
+        "text": "5.6 특수 페이즈: 일시정지, 재개, 종료",
+        "link": "/ko/recipe/special"
+      },
+      {
+        "text": "5.7 편집 탭: 여러 블록 한꺼번에 다루기",
+        "link": "/ko/recipe/edit"
+      },
+      {
+        "text": "5.8 백그라운드 페이즈",
+        "link": "/ko/recipe/background"
+      },
+      {
+        "text": "5.9 파라미터 탭",
+        "link": "/ko/recipe/parameters"
+      },
+      {
+        "text": "5.10 외부 모니터 탭",
+        "link": "/ko/recipe/monitor"
+      },
+      {
+        "text": "5.11 저장하기",
+        "link": "/ko/recipe/save"
+      }
+    ]
+  },
+  {
+    "text": "6장 레시피 실행과 디버그",
+    "collapsed": true,
+    "items": [
+      {
+        "text": "6.1 실행 버튼",
+        "link": "/ko/manual/execution"
+      },
+      {
+        "text": "6.2 실행하기",
+        "link": "/ko/manual/execution/run"
+      },
+      {
+        "text": "6.3 일시정지와 재개",
+        "link": "/ko/manual/execution/pause"
+      },
+      {
+        "text": "6.4 정지",
+        "link": "/ko/manual/execution/stop"
+      },
+      {
+        "text": "6.5 전체 속도",
+        "link": "/ko/manual/execution/speed"
+      },
+      {
+        "text": "6.6 실행 중 나오는 창",
+        "link": "/ko/manual/execution/dialogs"
+      },
+      {
+        "text": "6.7 실행 모니터 탭",
+        "link": "/ko/manual/execution/monitor"
+      },
+      {
+        "text": "6.8 디버그 모드",
+        "link": "/ko/manual/execution/debug"
+      }
+    ]
+  },
+  {
+    "text": "7장 로봇 콘솔",
+    "collapsed": true,
+    "items": [
+      {
+        "text": "7.1 화면 구성",
+        "link": "/ko/manual/robot-console"
+      },
+      {
+        "text": "7.2 왼쪽 패널",
+        "link": "/ko/manual/robot-console/left-panel"
+      },
+      {
+        "text": "7.3 위쪽 막대",
+        "link": "/ko/manual/robot-console/toolbar"
+      },
+      {
+        "text": "7.4 화면 분할",
+        "link": "/ko/manual/robot-console/split"
+      },
+      {
+        "text": "7.5 조작판",
+        "link": "/ko/manual/robot-console/controls"
+      }
+    ]
+  },
+  {
+    "text": "8장 블록 설명",
+    "collapsed": true,
+    "items": [
+      {
+        "text": "8.1 블록 설정 창의 주요 항목",
+        "link": "/ko/blocks/common"
+      },
+      {
+        "text": "8.2 이동 블록의 기본 개념",
+        "link": "/ko/blocks/motion"
+      },
+      {
+        "text": "8.3 티칭 블록",
+        "link": "/ko/blocks/teaching"
+      },
+      {
+        "text": "8.4 AiSA 블록",
+        "link": "/ko/blocks/aisa"
+      },
+      {
+        "text": "8.5 대기 블록",
+        "link": "/ko/blocks/wait"
+      },
+      {
+        "text": "8.6 흐름제어 블록",
+        "link": "/ko/blocks/flow"
+      },
+      {
+        "text": "8.7 파라미터 블록",
+        "link": "/ko/blocks/parameters"
+      },
+      {
+        "text": "8.8 라이브러리 블록",
+        "link": "/ko/blocks/library"
+      },
+      {
+        "text": "8.9 조건식 입력",
+        "link": "/ko/blocks/expressions"
+      }
+    ]
+  },
+  {
+    "text": "9장 블록 라이브러리",
+    "collapsed": true,
+    "items": [
+      {
+        "text": "9.1 목록 화면",
+        "link": "/ko/manual/block-library"
+      },
+      {
+        "text": "9.2 편집 화면",
+        "link": "/ko/manual/block-library/editor"
+      },
+      {
+        "text": "9.3 레시피에서 쓰기",
+        "link": "/ko/manual/block-library/usage"
+      }
+    ]
+  },
+  {
+    "text": "10장 포즈 라이브러리",
+    "collapsed": true,
+    "items": [
+      {
+        "text": "10.1 화면 구성",
+        "link": "/ko/manual/pose-library"
+      },
+      {
+        "text": "10.2 포즈 저장하기",
+        "link": "/ko/manual/pose-library/save"
+      },
+      {
+        "text": "10.3 포즈 고치기",
+        "link": "/ko/manual/pose-library/edit"
+      },
+      {
+        "text": "10.4 포즈 지우기",
+        "link": "/ko/manual/pose-library/delete"
+      }
+    ]
+  },
+  {
+    "text": "11장 모드버스 라이브러리",
+    "collapsed": true,
+    "items": [
+      {
+        "text": "11.1 모드버스 기본 개념",
+        "link": "/ko/manual/modbus-library"
+      },
+      {
+        "text": "11.2 Master 연결",
+        "link": "/ko/manual/modbus-library/master"
+      },
+      {
+        "text": "11.3 맵",
+        "link": "/ko/manual/modbus-library/map"
+      },
+      {
+        "text": "11.4 Slave 서비스",
+        "link": "/ko/manual/modbus-library/slave"
+      }
+    ]
+  },
+  {
+    "text": "12장 학습",
+    "collapsed": true,
+    "items": [
+      {
+        "text": "12.1 학습 기능이란",
+        "link": "/ko/manual/training"
+      },
+      {
+        "text": "12.2 학습 홈",
+        "link": "/ko/manual/training/home"
+      },
+      {
+        "text": "12.3 1단계: 환경 편집",
+        "link": "/ko/manual/training/environment"
+      },
+      {
+        "text": "12.4 2단계: 분류기",
+        "link": "/ko/manual/training/classifier"
+      },
+      {
+        "text": "12.5 3단계: 데모",
+        "link": "/ko/manual/training/demo"
+      },
+      {
+        "text": "12.6 4단계: 트레이닝 세션",
+        "link": "/ko/manual/training/training-session"
+      },
+      {
+        "text": "12.7 5단계: 레시피에서 쓰기",
+        "link": "/ko/manual/training/recipe"
+      }
+    ]
+  },
+  {
+    "text": "13장 시스템",
+    "collapsed": true,
+    "items": [
+      {
+        "text": "13.1 로그",
+        "link": "/ko/manual/system"
+      },
+      {
+        "text": "13.2 버전 및 라이선스",
+        "link": "/ko/manual/system/version"
+      },
+      {
+        "text": "13.3 화면 설정",
+        "link": "/ko/manual/system/display"
+      }
+    ]
+  },
+  {
+    "text": "14장 문제 해결",
+    "collapsed": true,
+    "items": [
+      {
+        "text": "14.1 장치 상태의 뜻",
+        "link": "/ko/troubleshooting"
+      },
+      {
+        "text": "14.2 증상별 조치",
+        "link": "/ko/troubleshooting/symptoms"
+      }
+    ]
+  },
+  {
+    "text": "15장 용어집",
+    "collapsed": true,
+    "items": [
+      {
+        "text": "15.1 ㄱ–ㅂ",
+        "link": "/ko/glossary"
+      },
+      {
+        "text": "15.2 ㅅ–ㅈ",
+        "link": "/ko/glossary/s-j"
+      },
+      {
+        "text": "15.3 ㅊ–ㅎ",
+        "link": "/ko/glossary/ch-h"
+      },
+      {
+        "text": "15.4 A–Z",
+        "link": "/ko/glossary/english"
+      }
+    ]
+  }
+]

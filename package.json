@@ -1,0 +1,23 @@
+{
+  "name": "plaif-studio-manual",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vitepress dev docs",
+    "build": "vitepress build docs",
+    "preview": "vitepress preview docs",
+    "manual:next": "node scripts/next-version.mjs"
+  },
+  "devDependencies": {
+    "@lucide/vue": "^1.94.0",
+    "pretendard": "^1.3.9",
+    "vitepress": "1.6.4",
+    "vue": "^3.5.48"
+  },
+  "version": "1.1.0",
+  "products": {
+    "1.1.0": {
+      "studio": "1.3.0"
+    }
+  }
+}

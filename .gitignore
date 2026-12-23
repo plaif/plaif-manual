@@ -1,0 +1,10 @@
+# Local inputs and review exports
+.env
+.env.*
+*.pdf
+plaif-manual-feedback*.json
+playwright-report/
+test-results/
+node_modules/
+docs/.vitepress/dist/
+docs/.vitepress/cache/
